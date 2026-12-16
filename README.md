@@ -16,6 +16,13 @@ A modern, robust Android application designed to streamline tuition class manage
 *   **Backend/BaaS:** Firebase
 *   **UI/UX:** XML, Material Design Components
 
+  ## 📸 App Screenshots
+
+| Login | Signup | Student Dashboard | Quiz Screen |
+| :---: | :---: | :---: | :---: |
+ | <img src="signup.png" width="200"> | <img src="Dashboard.png" width="200"> | <img src="quis.jpeg" width="200"> |<img src="Resourses.png" width="200">
+
+
 ## 🚀 Getting Started
 
 ### Prerequisites
