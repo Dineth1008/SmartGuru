@@ -20,7 +20,7 @@ A modern, robust Android application designed to streamline tuition class manage
 
 | Sign Up | Student Dashboard | Study Resources | Quiz Screen |
 | :---: | :---: | :---: | :---: |
-| <img src="Signup.png" width="200"> | <img src="Dashboard.png" width="200"> | <img src="Resources.png" width="200"> | <img src="Quis.jpeg" width="200"> |
+| <img src="Signup.png" width="200"> | <img src="Dashboard.png" width="200"> | <img src="Resourses.png" width="200"> | <img src="Quis.jpeg" width="200"> |
 
 
 ## 🚀 Getting Started
